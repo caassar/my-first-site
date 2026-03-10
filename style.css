@@ -1,0 +1,190 @@
+body{
+margin:0;
+font-family:'Poppins', sans-serif;
+color:white;
+background:#0f172a;
+scroll-behavior:smooth;
+}
+
+/* главный экран */
+
+.hero{
+
+height:100vh;
+
+background-image:
+linear-gradient(rgba(15,23,42,0.6),rgba(15,23,42,0.9)),
+url("photo.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.hero h1{
+font-family:"Exo 2", sans-serif;
+font-size:70px;
+margin:0;
+}
+
+.hero p{
+font-size:25px;
+margin:20px;
+}
+
+/* кнопка */
+
+button{
+
+padding:15px 35px;
+
+font-size:18px;
+
+background:linear-gradient(45deg,#3b82f6,#6366f1);
+
+border:none;
+
+color:white;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+
+}
+
+/* секции */
+
+section{
+
+padding:80px 20px;
+
+text-align:center;
+
+animation:fadeIn 1.2s ease;
+
+}
+
+.about{
+
+background:#1e293b;
+
+}
+
+.interests{
+
+background:#0f172a;
+
+}
+
+/* карточки */
+
+.cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+.card{
+
+background:#1e293b;
+
+padding:35px;
+
+border-radius:15px;
+
+width:220px;
+
+font-size:20px;
+
+transition:0.3s;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px) scale(1.05);
+
+background:#334155;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.5);
+
+}
+
+/* анимация */
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* Адаптация под маленькие экраны */
+@media (max-width: 768px) {
+
+.hero h1 {
+  font-size: 45px; /* меньше заголовок */
+}
+
+.hero p {
+  font-size: 18px; /* меньше подзаголовок */
+}
+
+button {
+  padding: 12px 25px; /* меньше кнопка */
+  font-size: 16px;
+}
+
+.cards {
+  flex-direction: column; /* карточки в столбик */
+  gap: 15px;
+}
+
+.card {
+  width: 80%; /* карточки под ширину экрана */
+  margin: 0 auto;
+}
+}
